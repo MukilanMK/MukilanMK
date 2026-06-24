@@ -3,7 +3,7 @@
 <div align="center">
 
 **Full-Stack Developer | Java | Python | MERN Stack Enthusiast**
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://mukilan-muthukumar-k.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukilan-muthukumar-6a9a23314/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itzzzmemukiluhhh/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MukilanMK/)
@@ -19,7 +19,15 @@
 I'm a passionate full-stack developer with expertise in building scalable web applications and backend systems. I love solving complex problems and continuously learning new technologies. With a strong foundation in both frontend and backend development, I create robust and user-friendly applications.
 
 ---
+## 🌐 My Portfolio
 
+Check out my complete portfolio to see more projects, case studies, and my professional journey:
+
+### 🔗 [Visit My Portfolio](https://mukilan-muthukumar-k.vercel.app/)
+
+*Showcasing my best work, skills, and experience in full-stack web development*
+
+---
 ## 💻 Tech Stack
 
 ### **Languages**
@@ -101,6 +109,7 @@ I'm a passionate full-stack developer with expertise in building scalable web ap
 
 I'm always interested in collaborating on interesting projects and discussing web development. Feel free to reach out:
 
+- **Portfolio**: [your-portfolio-link.com](https://mukilan-muthukumar-k.vercel.app/)
 - **LinkedIn**: [mukilan-muthukumar-6a9a23314](https://www.linkedin.com/in/mukilan-muthukumar-6a9a23314/)
 - **Instagram**: [@itzzzmemukiluhhh](https://www.instagram.com/itzzzmemukiluhhh/)
 - **GitHub**: [@MukilanMK](https://github.com/MukilanMK/)
